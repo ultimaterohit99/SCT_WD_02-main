@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Stopwatch</title>
+
+    <link rel="stylesheet"
+          th:href="@{/css/style.css}">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <h1>
+
+        ⏱ Stopwatch
+
+    </h1>
+
+    <div class="display-card">
+
+        <div id="display">
+
+            00:00:00.000
+
+        </div>
+
+    </div>
+
+    <div class="button-container">
+
+        <button id="startBtn">
+
+            ▶ Start
+
+        </button>
+
+        <button id="pauseBtn">
+
+            ⏸ Pause
+
+        </button>
+
+        <button id="resetBtn">
+
+            🔄 Reset
+
+        </button>
+
+        <button id="lapBtn">
+
+            🏁 Lap
+
+        </button>
+
+    </div>
+
+    <div class="lap-container">
+
+        <h2>
+
+            Lap Records
+
+        </h2>
+
+        <table>
+
+            <thead>
+
+            <tr>
+
+                <th>
+
+                    Lap
+
+                </th>
+
+                <th>
+
+                    Time
+
+                </th>
+
+            </tr>
+
+            </thead>
+
+            <tbody id="lapTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/stopwatch.js}"></script>
+
+<script th:src="@{/js/ui.js}"></script>
+
+<script th:src="@{/js/app.js}"></script>
+
+</body>
+
+</html>

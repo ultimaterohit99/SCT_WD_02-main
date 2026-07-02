@@ -1,0 +1,317 @@
+/* ===========================
+   Google Font
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   Animated Background
+=========================== */
+
+.background{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+            radial-gradient(circle at top left,#4facfe33,transparent 35%),
+            radial-gradient(circle at bottom right,#00f2fe33,transparent 35%);
+
+    z-index:-1;
+
+}
+
+/* ===========================
+   Main Card
+=========================== */
+
+.container{
+
+    width:700px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.3);
+
+    text-align:center;
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+h1{
+
+    color:white;
+
+    margin-bottom:25px;
+
+    font-size:38px;
+
+    letter-spacing:1px;
+
+}
+
+/* ===========================
+   Display
+=========================== */
+
+.display-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    margin-bottom:35px;
+
+}
+
+#display{
+
+    font-size:50px;
+
+    font-weight:700;
+
+    color:#2563eb;
+
+    letter-spacing:2px;
+
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.button-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+button{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    color:white;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 8px 18px rgba(0,0,0,.3);
+
+}
+
+/* Start */
+
+#startBtn{
+
+    background:#16a34a;
+
+}
+
+/* Pause */
+
+#pauseBtn{
+
+    background:#d97706;
+
+}
+
+/* Reset */
+
+#resetBtn{
+
+    background:#dc2626;
+
+}
+
+/* Lap */
+
+#lapBtn{
+
+    background:#2563eb;
+
+}
+
+/* ===========================
+   Lap Section
+=========================== */
+
+.lap-container{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+.lap-container h2{
+
+    margin-bottom:15px;
+
+    color:#1e3a8a;
+
+}
+
+/* ===========================
+   Table
+=========================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+th{
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:14px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+tbody tr:hover{
+
+    background:#f3f4f6;
+
+}
+
+/* ===========================
+   Scroll
+=========================== */
+
+tbody{
+
+    display:block;
+
+    max-height:220px;
+
+    overflow-y:auto;
+
+}
+
+thead,
+tbody tr{
+
+    display:table;
+
+    width:100%;
+
+    table-layout:fixed;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .container{
+
+        width:95%;
+
+        padding:25px;
+
+    }
+
+    #display{
+
+        font-size:34px;
+
+    }
+
+    .button-container{
+
+        flex-direction:column;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}
