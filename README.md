@@ -95,7 +95,7 @@ stopwatch
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/SCT_WD_02.git
+git clone https://github.com/ultimaterohit99/SCT_WD_02.git
 ```
 
 ### Open the Project
